@@ -8,9 +8,7 @@ interface NavbarProps {
 
 const NAV_LINKS = [
   { href: '#about', label: 'About' },
-  { href: '#experience', label: 'Experience' },
   { href: '#projects', label: 'Projects' },
-  { href: '#contact', label: 'Contact' },
 ];
 
 export function Navbar({ theme, onToggleTheme }: NavbarProps) {
@@ -57,6 +55,16 @@ export function Navbar({ theme, onToggleTheme }: NavbarProps) {
               {link.label}
             </a>
           ))}
+
+          <a
+            href={PROFILE.github}
+            target="_blank"
+            rel="noreferrer"
+            onClick={() => setMenuOpen(false)}
+            className="text-sm font-medium text-slate-600 transition-colors hover:text-slate-950 dark:text-slate-400 dark:hover:text-slate-100"
+          >
+            GitHub
+          </a>
 
           <button
             type="button"

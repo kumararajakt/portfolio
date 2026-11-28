@@ -6,20 +6,19 @@ export function About() {
       <div className="mb-9">
         <span className="mb-1.5 inline-block font-mono text-xs text-indigo-600 dark:text-indigo-400">01 / About</span>
         <h2 className="text-2xl font-bold tracking-tight text-slate-900 sm:text-3xl dark:text-slate-100">
-          Engineering with clarity and craft
+          Building across desktop &amp; web
         </h2>
       </div>
 
       <div className="grid grid-cols-1 items-start gap-10 md:grid-cols-[1fr_1.15fr]">
         <div className="space-y-4 text-slate-600 dark:text-slate-400">
           <p>
-            I enjoy turning complex problems into simple, maintainable software. Over the past few years, I&apos;ve
-            worked across the stack — designing intuitive front-end experiences, building high-throughput APIs, and
-            automating developer workflows.
+            I enjoy building fast, focused software across both the Linux desktop and the web. On the desktop side, I
+            build native applications using KDE Kirigami, Qt/QML, C++, and Rust.
           </p>
           <p>
-            When I&apos;m not writing code, I like exploring systems programming, contributing to open-source tooling,
-            and refining my Linux/terminal setup.
+            On the web, I work with React, TypeScript, and Node.js/Bun to create responsive interfaces and clean
+            backend APIs.
           </p>
         </div>
 

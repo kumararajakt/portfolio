@@ -5,9 +5,9 @@ type FilterValue = 'all' | ProjectCategory;
 
 const FILTERS: { label: string; value: FilterValue }[] = [
   { label: 'All', value: 'all' },
-  { label: 'Full-Stack', value: 'fullstack' },
-  { label: 'Frontend', value: 'frontend' },
-  { label: 'Systems / CLI', value: 'cli' },
+  { label: 'KDE / Kirigami', value: 'kde' },
+  { label: 'React & Node.js', value: 'web' },
+  { label: 'Systems / Rust', value: 'systems' },
 ];
 
 export function Projects() {
@@ -21,7 +21,7 @@ export function Projects() {
       <div className="mb-9 flex flex-wrap items-end justify-between gap-4">
         <div>
           <span className="mb-1.5 inline-block font-mono text-xs text-indigo-600 dark:text-indigo-400">
-            03 / Projects
+            02 / Projects
           </span>
           <h2 className="text-2xl font-bold tracking-tight text-slate-900 sm:text-3xl dark:text-slate-100">
             Selected work
@@ -71,6 +71,8 @@ export function Projects() {
                   {project.liveUrl && (
                     <a
                       href={project.liveUrl}
+                      target="_blank"
+                      rel="noreferrer"
                       aria-label={`${project.title} Live Demo`}
                       className="transition hover:text-slate-900 dark:hover:text-slate-100"
                     >

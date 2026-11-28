@@ -1,4 +1,4 @@
-export type ProjectCategory = 'fullstack' | 'frontend' | 'cli';
+export type ProjectCategory = 'kde' | 'web' | 'systems';
 
 export interface Project {
   id: string;
@@ -11,13 +11,6 @@ export interface Project {
   liveUrl?: string;
 }
 
-export interface ExperienceItem {
-  period: string;
-  company: string;
-  role: string;
-  summary: string;
-}
-
 export interface SkillGroup {
   label: string;
   items: string[];
@@ -26,103 +19,96 @@ export interface SkillGroup {
 export const PROFILE = {
   brand: 'kumar.dev',
   name: 'Kumar',
-  role: 'Full-Stack Engineer',
-  availability: 'Available for new opportunities',
-  headline: 'Building fast, reliable software for the web & cloud.',
+  role: 'Full-Stack & Linux Desktop Developer',
+  availability: 'Building for Web & Linux Desktop',
+  headline: 'Crafting native KDE Kirigami apps and modern web software.',
   subtitle:
-    "Hi, I'm Kumar — a full-stack software engineer focused on clean architecture, responsive interfaces, and resilient backend systems.",
-  email: 'hello@example.com',
-  github: 'https://github.com/',
-  linkedin: 'https://linkedin.com/',
-  focus: ['TypeScript & React', 'Bun, Node.js & Go', 'Cloud Infrastructure'],
-  currently: 'Shipping clean products',
+    "Hi, I'm Kumar — a developer building lightweight Linux desktop applications with KDE Kirigami & Qt, alongside full-stack web apps with React and Node.js.",
+  github: 'https://github.com/kumararajakt',
+  focus: ['KDE Kirigami & Qt / QML', 'React & TypeScript', 'Node.js & Rust'],
+  currently: 'Building desktop & web tools',
 };
 
 export const SKILL_GROUPS: SkillGroup[] = [
   {
-    label: 'Languages',
-    items: ['TypeScript', 'JavaScript', 'Python', 'Go', 'SQL'],
+    label: 'Desktop & KDE',
+    items: ['KDE Kirigami', 'Qt / QML', 'C++', 'Rust'],
   },
   {
     label: 'Frontend',
-    items: ['React', 'Next.js', 'HTML / CSS', 'Tailwind CSS'],
+    items: ['React', 'TypeScript', 'JavaScript', 'Tailwind CSS'],
   },
   {
-    label: 'Backend & Data',
-    items: ['Bun', 'Node.js', 'PostgreSQL', 'Redis', 'REST & GraphQL'],
+    label: 'Backend & Runtime',
+    items: ['Node.js', 'Bun', 'REST APIs', 'SQL'],
   },
   {
-    label: 'DevOps & Tools',
-    items: ['Docker', 'Linux', 'GitHub Actions', 'AWS'],
-  },
-];
-
-export const EXPERIENCES: ExperienceItem[] = [
-  {
-    period: '2024 — Present',
-    company: 'Acme Cloud Systems',
-    role: 'Senior Software Engineer',
-    summary:
-      'Architected real-time observability dashboards in React and TypeScript, reducing query latency by 42% and mentoring a team of four engineers on API design and testing.',
-  },
-  {
-    period: '2022 — 2024',
-    company: 'Northstar Labs',
-    role: 'Full-Stack Developer',
-    summary:
-      'Built customer-facing web applications and Node.js/Bun microservices backed by PostgreSQL, automating CI/CD pipelines and improving deployment reliability.',
-  },
-  {
-    period: '2020 — 2022',
-    company: 'Pixel & Logic Studio',
-    role: 'Frontend Engineer',
-    summary:
-      'Delivered accessible, responsive marketing sites and design-system components with a strong focus on Core Web Vitals and cross-browser consistency.',
+    label: 'Platforms & Tools',
+    items: ['Linux', 'KDE Plasma', 'Git', 'Vite'],
   },
 ];
 
 export const PROJECTS: Project[] = [
   {
-    id: 'pulseboard',
-    title: 'PulseBoard',
-    category: 'fullstack',
-    categoryLabel: 'Full-Stack',
+    id: 'checkd',
+    title: 'CheckD',
+    category: 'kde',
+    categoryLabel: 'KDE / Kirigami',
     description:
-      'Real-time service health & incident status platform with WebSocket updates, webhook alerts, and role-based access control.',
-    tags: ['TypeScript', 'React', 'PostgreSQL'],
-    codeUrl: 'https://github.com/',
-    liveUrl: '#',
+      'A fast, lightweight desktop task and todo manager built with KDE Kirigami, Qt, and C++.',
+    tags: ['KDE Kirigami', 'Qt', 'C++'],
+    codeUrl: 'https://github.com/kumararajakt/checkd',
   },
   {
-    id: 'envguard',
-    title: 'envguard',
-    category: 'cli',
-    categoryLabel: 'Systems / CLI',
+    id: 'finly',
+    title: 'Finly',
+    category: 'web',
+    categoryLabel: 'React & Node.js',
     description:
-      'Fast CLI tool written in Go that validates .env schemas against project templates in CI pipelines before deployment.',
-    tags: ['Go', 'CLI', 'GitHub Actions'],
-    codeUrl: 'https://github.com/',
+      'Personal finance manager web application built with React, TypeScript, and a Node.js backend.',
+    tags: ['React', 'TypeScript', 'Node.js'],
+    codeUrl: 'https://github.com/kumararajakt/Finly',
+    liveUrl: 'https://finly-client.vercel.app',
   },
   {
-    id: 'typescale-studio',
-    title: 'TypeScale Studio',
-    category: 'frontend',
-    categoryLabel: 'Frontend',
+    id: 'finly-desktop',
+    title: 'Finly Desktop',
+    category: 'kde',
+    categoryLabel: 'KDE / Kirigami',
     description:
-      'Interactive fluid typography and CSS clamp() generator with live responsive previews and one-click token export.',
-    tags: ['React', 'CSS', 'Design Tokens'],
-    codeUrl: 'https://github.com/',
-    liveUrl: '#',
+      'Native Linux desktop client for Finly built with QML and KDE Kirigami.',
+    tags: ['QML', 'KDE Kirigami', 'Qt'],
+    codeUrl: 'https://github.com/kumararajakt/finly-desktop',
   },
   {
-    id: 'snapmock-api',
-    title: 'SnapMock API',
-    category: 'fullstack',
-    categoryLabel: 'Full-Stack',
+    id: 'pelliper',
+    title: 'Pelliper',
+    category: 'kde',
+    categoryLabel: 'KDE / Kirigami',
     description:
-      'Instant REST & GraphQL mock server generator from OpenAPI specs with latency simulation and request logs.',
-    tags: ['Bun', 'Redis', 'Docker'],
-    codeUrl: 'https://github.com/',
-    liveUrl: '#',
+      'Native C++ desktop application paired with a Rust background daemon (pelliper-daemon).',
+    tags: ['C++', 'Rust', 'Linux'],
+    codeUrl: 'https://github.com/kumararajakt/Pelliper',
+  },
+  {
+    id: 'wpr',
+    title: 'wpr',
+    category: 'web',
+    categoryLabel: 'React & Web',
+    description:
+      'Interactive browser-based wallpaper generator built with TypeScript.',
+    tags: ['TypeScript', 'React', 'Canvas'],
+    codeUrl: 'https://github.com/kumararajakt/wpr',
+    liveUrl: 'https://kumararajakt.github.io/wpr/',
+  },
+  {
+    id: 'quicksettings',
+    title: 'QuickSettings',
+    category: 'systems',
+    categoryLabel: 'Systems / Rust',
+    description:
+      'Quick settings panel built in Rust for the COSMIC desktop environment.',
+    tags: ['Rust', 'COSMIC', 'Linux'],
+    codeUrl: 'https://github.com/kumararajakt/QuickSettings',
   },
 ];

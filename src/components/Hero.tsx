@@ -17,7 +17,7 @@ export function Hero() {
           {PROFILE.subtitle}
         </p>
 
-        <div className="mb-7 flex flex-wrap gap-3.5">
+        <div className="flex flex-wrap gap-3.5">
           <a
             href="#projects"
             className="inline-flex items-center justify-center rounded-xl bg-indigo-600 px-5 py-3 text-sm font-semibold text-white transition hover:-translate-y-0.5 hover:bg-indigo-500"
@@ -25,24 +25,12 @@ export function Hero() {
             View Projects
           </a>
           <a
-            href="#contact"
+            href={PROFILE.github}
+            target="_blank"
+            rel="noreferrer"
             className="inline-flex items-center justify-center rounded-xl border border-slate-300 bg-white px-5 py-3 text-sm font-semibold text-slate-900 transition hover:-translate-y-0.5 hover:border-slate-400 dark:border-slate-700 dark:bg-slate-900 dark:text-slate-100 dark:hover:border-slate-500"
           >
-            Get in Touch
-          </a>
-        </div>
-
-        <div className="flex flex-wrap items-center gap-2.5 text-sm text-slate-600 dark:text-slate-400">
-          <a href={PROFILE.github} target="_blank" rel="noreferrer" className="transition hover:text-indigo-500">
-            GitHub
-          </a>
-          <span aria-hidden="true">/</span>
-          <a href={PROFILE.linkedin} target="_blank" rel="noreferrer" className="transition hover:text-indigo-500">
-            LinkedIn
-          </a>
-          <span aria-hidden="true">/</span>
-          <a href={`mailto:${PROFILE.email}`} className="transition hover:text-indigo-500">
-            {PROFILE.email}
+            GitHub Profile &nearr;
           </a>
         </div>
       </div>
@@ -66,7 +54,7 @@ export function Hero() {
             {'  '}
             <span className="text-sky-300">name</span>: <span className="text-emerald-300">"{PROFILE.name}"</span>,{'\n'}
             {'  '}
-            <span className="text-sky-300">role</span>: <span className="text-emerald-300">"{PROFILE.role}"</span>,{'\n'}
+            <span className="text-sky-300">github</span>: <span className="text-emerald-300">"@kumararajakt"</span>,{'\n'}
             {'  '}
             <span className="text-sky-300">focus</span>: [{'\n'}
             {PROFILE.focus.map((item, idx) => (
@@ -80,9 +68,7 @@ export function Hero() {
             {'  '}],{'\n'}
             {'  '}
             <span className="text-sky-300">currently</span>:{' '}
-            <span className="text-emerald-300">"{PROFILE.currently}"</span>,{'\n'}
-            {'  '}
-            <span className="text-sky-300">openToWork</span>: <span className="text-amber-300">true</span>
+            <span className="text-emerald-300">"{PROFILE.currently}"</span>
             {'\n}'};
           </code>
         </pre>
